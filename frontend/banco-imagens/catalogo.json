@@ -1,0 +1,206 @@
+[
+  {
+    "id": "campaign",
+    "title": "Campanha: estilo em movimento",
+    "category": "Editorial",
+    "file": "../assets/campaign.png",
+    "alt": "Mulher de blazer oliva caminhando entre paredes de pedra clara",
+    "origin": "ImageGen integrado",
+    "illustrative": true
+  },
+  {
+    "id": "look-olive",
+    "title": "Alfaiataria natural",
+    "category": "Looks",
+    "file": "../assets/look-olive.png",
+    "alt": "Look editorial com blazer oliva e calça clara",
+    "origin": "ImageGen integrado",
+    "illustrative": true
+  },
+  {
+    "id": "look-terra",
+    "title": "Terracota e luz",
+    "category": "Looks",
+    "file": "../assets/look-terra.png",
+    "alt": "Look editorial com vestido terracota",
+    "origin": "ImageGen integrado",
+    "illustrative": true
+  },
+  {
+    "id": "station-conceito",
+    "title": "Movra Station na loja",
+    "category": "Station",
+    "file": "../assets/station-conceito.png",
+    "alt": "Conceito de totem preto em boutique de tons naturais",
+    "origin": "ImageGen integrado",
+    "illustrative": true
+  },
+  {
+    "id": "peca-1",
+    "title": "Blazer de linho",
+    "category": "Peças",
+    "file": "../assets/wardrobe.png",
+    "alt": "Blazer de linho",
+    "origin": "ImageGen integrado — atlas existente",
+    "illustrative": true,
+    "atlas": {
+      "columns": 4,
+      "rows": 3,
+      "index": 0
+    }
+  },
+  {
+    "id": "peca-2",
+    "title": "Regata canelada",
+    "category": "Peças",
+    "file": "../assets/wardrobe.png",
+    "alt": "Regata canelada",
+    "origin": "ImageGen integrado — atlas existente",
+    "illustrative": true,
+    "atlas": {
+      "columns": 4,
+      "rows": 3,
+      "index": 1
+    }
+  },
+  {
+    "id": "peca-3",
+    "title": "Calça de alfaiataria",
+    "category": "Peças",
+    "file": "../assets/wardrobe.png",
+    "alt": "Calça de alfaiataria",
+    "origin": "ImageGen integrado — atlas existente",
+    "illustrative": true,
+    "atlas": {
+      "columns": 4,
+      "rows": 3,
+      "index": 2
+    }
+  },
+  {
+    "id": "peca-4",
+    "title": "Mocassim de couro",
+    "category": "Peças",
+    "file": "../assets/wardrobe.png",
+    "alt": "Mocassim de couro",
+    "origin": "ImageGen integrado — atlas existente",
+    "illustrative": true,
+    "atlas": {
+      "columns": 4,
+      "rows": 3,
+      "index": 3
+    }
+  },
+  {
+    "id": "peca-5",
+    "title": "Camisa de algodão",
+    "category": "Peças",
+    "file": "../assets/wardrobe.png",
+    "alt": "Camisa de algodão",
+    "origin": "ImageGen integrado — atlas existente",
+    "illustrative": true,
+    "atlas": {
+      "columns": 4,
+      "rows": 3,
+      "index": 4
+    }
+  },
+  {
+    "id": "peca-6",
+    "title": "Jeans reto",
+    "category": "Peças",
+    "file": "../assets/wardrobe.png",
+    "alt": "Jeans reto",
+    "origin": "ImageGen integrado — atlas existente",
+    "illustrative": true,
+    "atlas": {
+      "columns": 4,
+      "rows": 3,
+      "index": 5
+    }
+  },
+  {
+    "id": "peca-7",
+    "title": "Vestido midi",
+    "category": "Peças",
+    "file": "../assets/wardrobe.png",
+    "alt": "Vestido midi",
+    "origin": "ImageGen integrado — atlas existente",
+    "illustrative": true,
+    "atlas": {
+      "columns": 4,
+      "rows": 3,
+      "index": 6
+    }
+  },
+  {
+    "id": "peca-8",
+    "title": "Bolsa de couro",
+    "category": "Peças",
+    "file": "../assets/wardrobe.png",
+    "alt": "Bolsa de couro",
+    "origin": "ImageGen integrado — atlas existente",
+    "illustrative": true,
+    "atlas": {
+      "columns": 4,
+      "rows": 3,
+      "index": 7
+    }
+  },
+  {
+    "id": "peca-9",
+    "title": "Tricô essencial",
+    "category": "Peças",
+    "file": "../assets/wardrobe.png",
+    "alt": "Tricô essencial",
+    "origin": "ImageGen integrado — atlas existente",
+    "illustrative": true,
+    "atlas": {
+      "columns": 4,
+      "rows": 3,
+      "index": 8
+    }
+  },
+  {
+    "id": "peca-10",
+    "title": "Calça ampla",
+    "category": "Peças",
+    "file": "../assets/wardrobe.png",
+    "alt": "Calça ampla",
+    "origin": "ImageGen integrado — atlas existente",
+    "illustrative": true,
+    "atlas": {
+      "columns": 4,
+      "rows": 3,
+      "index": 9
+    }
+  },
+  {
+    "id": "peca-11",
+    "title": "Tênis minimalista",
+    "category": "Peças",
+    "file": "../assets/wardrobe.png",
+    "alt": "Tênis minimalista",
+    "origin": "ImageGen integrado — atlas existente",
+    "illustrative": true,
+    "atlas": {
+      "columns": 4,
+      "rows": 3,
+      "index": 10
+    }
+  },
+  {
+    "id": "peca-12",
+    "title": "Trench coat",
+    "category": "Peças",
+    "file": "../assets/wardrobe.png",
+    "alt": "Trench coat",
+    "origin": "ImageGen integrado — atlas existente",
+    "illustrative": true,
+    "atlas": {
+      "columns": 4,
+      "rows": 3,
+      "index": 11
+    }
+  }
+]
